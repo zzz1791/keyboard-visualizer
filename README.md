@@ -1,6 +1,6 @@
-![Keyboard](kb.png)
-
 # Keyboard Visualizer
+
+![Keyboard](kb.png)
 
 A sleek, lightweight, and highly optimized virtual keyboard visualizer built using Python and CustomTkinter. It monitors global keyboard events and highlights active keys in real-time, making it perfect for streaming, screen recording, presentations, or accessibility purposes.
 
@@ -31,7 +31,7 @@ keyboard/
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/zzz1791/keyboard-visualizer.git
+   git clone https://github.com/zzzuhn/keyboard-visualizer.git
    cd keyboard-visualizer
    ```
 
